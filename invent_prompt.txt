@@ -1,0 +1,17 @@
+Create a dataset to train a model that checks job and internship postings for fraud, aimed at students and fresh graduates in India.
+
+INPUT: one training example is a user message with a job or internship posting (and sometimes "Recruiter email: ..."). Postings look like what appears on LinkedIn, Naukri, Internshala, WhatsApp forwards, Telegram groups and Instagram ads. Lengths vary from 2 lines to 20 lines. Use Indian context: rupees (Rs, ₹, LPA, stipend per month), Indian cities, Indian colleges, and some Hinglish. Include a mix of company types: real-looking MNCs, startups, local firms.
+
+OUTPUT: the assistant reply is only valid JSON with these keys:
+- risk_score: integer 0 to 100
+- risk_level: "Low" (0-24), "Medium" (25-54) or "High" (55-100)
+- red_flags: list of short strings, each naming one problem and quoting the words from the posting that show it (empty list for safe postings)
+- explanation: 2 to 4 simple sentences in plain English telling a student why the posting is or is not suspicious
+- advice: 1 to 2 sentences on what the student should do next
+
+DISTRIBUTION (about): 45% genuine postings, 40% fraudulent, 15% borderline or unclear (these get Medium).
+Fraud types to cover evenly: (1) asks for registration, training, kit, laptop or security fee; (2) fake cheque or equipment reimbursement; (3) contact only on WhatsApp or Telegram; (4) very high pay for typing, data entry, liking or reviewing tasks; (5) big company name but gmail/yahoo email; (6) asks for Aadhaar, PAN, bank details or OTP before any offer; (7) pyramid or refer-and-earn schemes; (8) crypto, prepaid task or "recharge your account" schemes; (9) offer letter with no interview and fake urgency; (10) unrealistic internship stipends with guaranteed placement.
+
+IMPORTANT: Genuine postings must look realistic and some must contain things that only look scary but are fine, for example a low or unpaid stipend, a skills test, a background check after the offer, equipment provided by the company, commission-based sales roles from known companies, or a company using its own official domain email. These must get Low risk so the model does not cry wolf. Borderline postings are missing key details (no company name, vague role, contact only by phone) but have no clear scam trick.
+
+Keep risk_score consistent with the red flags: each serious flag (fee, sensitive documents, fake company email, crypto tasks) adds a lot, weaker flags (urgency, vague role) add a little. Vary wording, sentence structure, tone and formatting between examples. Never use real people's names or real phone numbers. Do not repeat the same posting with small changes.
