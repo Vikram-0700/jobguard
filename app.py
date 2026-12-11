@@ -4,41 +4,23 @@ Set MODEL_PATH to the folder (or Hugging Face repo) with the model trained on Ad
 import json, os, re
 import streamlit as st
 from rules import run_rules, level
-from parse_utils import parse_completion
+import model_utils
 
 MODEL_PATH = os.environ.get("MODEL_PATH", "./model")
 
 SYSTEM = ("You check job and internship postings for fraud. Reply only with JSON using keys "
           "risk_score (0-100), risk_level, red_flags (list), explanation, advice.")
 
-@st.cache_resource(show_spinner="Loading trained model...")
+@st.cache_resource(show_spinner="Loading trained model (first time takes a while)...")
 def load_model():
     try:
-        import torch
-        from transformers import AutoTokenizer
-        tok = AutoTokenizer.from_pretrained(MODEL_PATH)
-        if os.path.exists(os.path.join(MODEL_PATH, "adapter_config.json")):
-            from peft import AutoPeftModelForCausalLM
-            model = AutoPeftModelForCausalLM.from_pretrained(MODEL_PATH, torch_dtype="auto", device_map="auto")
-        else:
-            from transformers import AutoModelForCausalLM
-            model = AutoModelForCausalLM.from_pretrained(MODEL_PATH, torch_dtype="auto", device_map="auto")
-        return tok, model
+        return model_utils.load(MODEL_PATH)
     except Exception as e:
         return None, str(e)
 
 def ask_model(tok, model, posting, email):
-    # Same shape as the training prompts: posting text, then "Recruiter email: ..."
-    user = posting.strip() + (f" Recruiter email: {email.strip()}" if email.strip() else "")
-    msgs = [{"role": "user", "content": user}]
-    try:
-        prompt = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
-    except Exception:
-        prompt = user
-    ids = tok(prompt, return_tensors="pt").to(model.device)
-    out = model.generate(**ids, max_new_tokens=400, do_sample=False)
-    text = tok.decode(out[0][ids["input_ids"].shape[1]:], skip_special_tokens=True)
-    return parse_completion(text)
+    parsed, _ = model_utils.answer(tok, model, posting, email)
+    return parsed
 
 st.set_page_config(page_title="JobGuard", page_icon="🛡️")
 st.title("🛡️ JobGuard")
@@ -50,6 +32,8 @@ email = st.text_input("Recruiter email (optional)")
 if st.button("Check posting", type="primary") and posting.strip():
     rule_score, flags = run_rules(posting, email)
     tok, model = load_model()
+    if tok is None:
+        st.error("Model error: " + str(model)[:400])
     result = ask_model(tok, model, posting, email) if tok else None
 
     if result:

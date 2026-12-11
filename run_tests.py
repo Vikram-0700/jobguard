@@ -1,28 +1,18 @@
 """Run test_postings.csv through the trained model and the rules.
 Usage:  MODEL_PATH=<model folder or HF repo> python run_tests.py
 Works on a Mac, or on a free Colab / Kaggle GPU."""
-import csv, json, os, re, sys
-import torch
-from transformers import AutoTokenizer
+import csv, json, os
 from rules import run_rules, level
-from parse_utils import parse_completion
+import model_utils
 
 MODEL_PATH = os.environ.get("MODEL_PATH", "./model")
-tok = AutoTokenizer.from_pretrained(MODEL_PATH)
-if os.path.exists(os.path.join(MODEL_PATH, "adapter_config.json")):
-    from peft import AutoPeftModelForCausalLM
-    model = AutoPeftModelForCausalLM.from_pretrained(MODEL_PATH, torch_dtype="auto", device_map="auto")
-else:
-    from transformers import AutoModelForCausalLM
-    model = AutoModelForCausalLM.from_pretrained(MODEL_PATH, torch_dtype="auto", device_map="auto")
+tok, model = model_utils.load(MODEL_PATH)
 
 def ask(posting):
-    msgs = [{"role": "user", "content": posting}]
-    prompt = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
-    ids = tok(prompt, return_tensors="pt").to(model.device)
-    out = model.generate(**ids, max_new_tokens=400, do_sample=False)
-    text = tok.decode(out[0][ids["input_ids"].shape[1]:], skip_special_tokens=True)
-    return parse_completion(text)
+    parsed, raw = model_utils.answer(tok, model, posting)
+    if parsed is None:
+        print("   (could not read model answer):", raw[:200].replace("\n", " "))
+    return parsed
 
 rows = list(csv.DictReader(open("test_postings.csv", encoding="utf-8")))
 rules_ok = model_ok = final_ok = 0

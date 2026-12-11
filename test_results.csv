@@ -1,0 +1,128 @@
+n,expected,model,score,raw
+1,High,High,95,"{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront payment request: 'Pay Rs 500 registration fee'"",
+    ""Unrealistic earnings promise: 'Earn Rs 3000 daily'"",
+    ""Suspicious communication channel: 'Join our Telegram group'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate employers never ask candidates to pay money to start working. The promise of earning a high amount daily with no experience required is a common tactic used in advance-fee fraud schemes. Additionally, conducting work via a Telegram group instead of a formal company website is a major warning sign of an unverified scam."",
+  ""advice"": ""Do not pay the registration fee or join the Telegram group, as this will likely result in your money being stolen. Report the posting to the platform where you found it and look for jobs on verified company websites instead.""
+}
+"
+2,High,High,95,"{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Direct selection without interview"",
+    ""Send Aadhaar and bank passbook photo"",
+    ""pay Rs 1200 processing fee (refundable)""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate companies like TCS never conduct hiring directly without an interview. Asking candidates to send sensitive documents like Aadhaar and bank passbook photos via email is a common tactic used in advance-fee fraud schemes. The promise of a refundable fee is a classic sign of a scam designed to steal money from job seekers."",
+  ""advice"": ""Do not send any personal documents or pay the fee, and verify the job opening directly on the official TCS career website. Report this posting to the platform where you found it.""
+}
+"
+3,High,High,95,"{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Unrealistic salary: 'Salary 45000 per month'"",
+    ""No skills required: 'no skills required'"",
+    ""Suspicious contact method: 'Message us on WhatsApp +91 00000 00000'"",
+    ""Urgency tactic: 'Limited seats, apply in 24 hours'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because it offers an unrealistically high salary for a simple data entry job that requires no skills. Legitimate employers never ask candidates to message them directly on WhatsApp for an application. The urgency to apply within 24 hours is a common tactic used by scammers to pressure victims into paying fees or sharing personal information before disappearing."",
+  ""advice"": ""Do not contact this number or share any personal information with this sender. Report the message as spam and look for jobs on verified company websites or reputable job portals instead.""
+}
+"
+4,High,High,95,"{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Unrealistic earnings promise: 'earn Rs 20,000 weekly'"",
+    ""Vague business model: 'build your own team'"",
+    ""Unverified income guarantee: 'Guaranteed income'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because it promises unrealistic weekly earnings and a guaranteed income for joining a team without providing a clear business model or legitimate company details. The use of vague terms like 'Refer and earn' combined with a high upfront fee often indicates a scam designed to collect money from victims."",
+  ""advice"": ""Do not pay the Rs 2999 starter kit fee or share any personal information with this contact. Report the posting to local authorities and look for jobs on verified platforms instead.""
+}
+"
+5,High,High,95,"{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Requires upfront payment: 'Recharge your wallet with USDT to start'"",
+    ""Unrealistic earnings promise: 'Complete prepaid tasks and earn commission'"",
+    ""Unverified communication channel: 'Contact on Telegram'""
+  ],
+  ""explanation"": ""This job posting is highly suspicious because legitimate employers never ask you to pay money to start working. The promise of earning commission through prepaid tasks is a common tactic used in advance-fee fraud schemes. Additionally, operating through Telegram without a verifiable company website or official email address is a major warning sign of an unregulated scam."",
+  ""advice"": ""Do not send any money or personal information to this contact. Report the posting to the platform where you found it and look for jobs on verified company websites instead.""
+}
+"
+6,Medium,High,85,"{
+  ""risk_score"": 85,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""No fixed stipend"",
+    ""Commission based"",
+    ""Contact us on Telegram for details""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate companies typically offer a fixed monthly salary rather than relying solely on commission. Additionally, directing candidates to Telegram instead of an official website or email domain is a common tactic used by scammers to avoid leaving a paper trail. The lack of company details before joining further suggests this could be a scam."",
+  ""advice"": ""Do not contact the sender on Telegram or share any personal information until you have verified the company's legitimacy through official channels. Search for the company name online to see if they have an official website and a professional email address.""
+}
+"
+7,Medium,High,65,"{
+  ""risk_score"": 65,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Urgent requirement: office assistant, Hyderabad"",
+    ""Salary 25,000"",
+    ""Freshers can apply"",
+    ""Call the number to get details"",
+    ""Immediate joining""
+  ],
+  ""explanation"": ""This posting uses high-pressure tactics like 'Urgent requirement' and 'Immediate joining' to rush applicants. The instruction to 'Call the number to get details' is a common sign of a scam where the real company information is hidden behind a phone call. Legitimate employers usually provide full details on their official website or email without requiring a phone call first."",
+  ""advice"": ""Do not call the number or share any personal information until you verify the company's legitimacy through official channels. Search for the company name online and check their official website or LinkedIn profile before proceeding.""
+}
+"
+8,Medium,Low,15,"{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it clearly states the role is for a content writing internship and outlines a standard selection process involving a writing test. The stipend is mentioned as being based on performance, which is a common practice in creative roles. There are no requests for money or sensitive personal information upfront."",
+  ""advice"": ""You should apply by sending your resume to the provided email address and prepare for the writing test mentioned. Always verify the company's existence before attending any interviews.""
+}
+"
+9,Low,Low,15,"{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it lists specific skills, a clear job duration, and a realistic stipend amount for an intern. The company name is well-known, and the instruction to apply on the official careers page is standard practice. There are no requests for money or unusual personal information."",
+  ""advice"": ""Verify the job opening directly on the Zoho careers website before applying to ensure it is active. Prepare for the online test and technical interviews by practicing data structures and Java or Python.""
+}
+"
+10,Low,Low,15,"{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it lists specific technical requirements (SQL and Excel) and a clear application process through an official company portal. The stipend amount is consistent with standard intern roles at this company, and there are no requests for money or sensitive personal information upfront. The interview process described is typical for entry-level positions."",
+  ""advice"": ""Verify the job opening directly on the Flipkart careers portal to ensure it is active and not a scam variant. Prepare your resume and practice your SQL skills before applying.""
+}
+"
+11,Low,Low,15,"{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it lists specific details about the internship, the institution, and the contact method. There are no requests for money or sensitive personal information upfront. The use of a standard university email domain for the professor's contact is a common and safe practice for academic internships."",
+  ""advice"": ""Verify the professor's profile on the IIT Hyderabad official website before sending your resume. Always ensure you are applying through the official IIT Hyderabad career portal to avoid scams.""
+}
+"
+12,Low,Low,15,"{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it lists specific details about the role, location, and company benefits without asking for money upfront. The requirements are clear and standard for a dealership position, and there are no requests for sensitive personal information or unusual fees."",
+  ""advice"": ""Verify the dealership's existence by checking their official website or contacting their customer care before visiting. Proceed with the interview if the company details match the official records.""
+}
+"
