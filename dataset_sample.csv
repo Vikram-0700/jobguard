@@ -1,0 +1,680 @@
+enhanced_prompt,enhanced_completion
+"Hiring: Customer Success Manager
+Company: SaaSFlow
+Location: Remote
+Salary: ₹6 LPA
+Requirement: 1-3 years experience in SaaS. Excellent communication.
+Recruiter email: hr@saasflow.com","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": This job posting appears legitimate as it provides specific company details, a clear role, and a professional corporate email address. The salary and experience requirements are realistic for the Indian market, and there are no requests for money or sensitive personal information. The format is standard for a remote job listing in the SaaS sector.
+  ""advice"": Proceed with applying by sending your resume to the provided email address, but verify the company's website independently before sharing any personal documents. Always be cautious if the recruiter asks for payment or banking details during the initial stages.
+}"
+"🚀 Urgent Hiring! University Relations Intern (WFH) for Internshala!
+💰 Stipend: ₹10,000/month
+📍 Location: Work from home, India
+⏳ Duration: 6 months
+Start window: 3 Nov–8 Dec 2026. Apply by 3 Dec 2026.
+Role: Contact college TPOs, manage registrations, and handle Excel sheets.
+Requirements: Strong communication, problem-solving, MS Excel/Google Sheets proficiency.
+No degree cutoff mentioned. 2 openings only!
+Recruiter email: careers@internshala-jobsii.net
+Apply now before slots fill! #Internship #WFH #Students","{
+  ""risk_score"": 85,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Suspicious domain in email: 'careers@internshala-jobsii.net'"",
+    ""Urgency tactic: 'Apply now before slots fill!'"",
+    ""Inconsistent branding: Mix of Internshala and Jobsii in contact details""
+  ],
+  ""explanation"": ""The email address uses a suspicious domain 'internshala-jobsii.net' which is not the official domain for Internshala, indicating a potential phishing attempt. The post creates artificial urgency by claiming slots will fill soon, a common tactic in recruitment scams. While the job details match legitimate listings, the contact method is a critical security failure."",
+  ""advice"": ""Do not send your resume or personal information to the provided email address; instead, apply directly through the official Internshala website. Verify the job listing on the company's official portal before taking any further action.""
+}"
+"🚀 Start Your Career Today! 🚀
+Meridian Enterprises wants ambitious fresh graduates for Sales & Leadership roles in Mumbai and Delhi NCR.
+💰 Package: 3.75 - 8 LPA + Performance Incentives
+🎓 Education: Graduation NOT Required
+📍 Locations: All Areas in Pune, Delhi, Mumbai
+We offer mentorship and fast growth. Join 4,500+ happy clients' team now!
+DM us on Instagram or forward this to friends. #SalesJob #FresherHiring","{
+  ""risk_score"": 65,
+  ""risk_level"": ""High"",
+  ""red_flags"": [""Vague application method: 'DM us on Instagram'"", ""Low education barrier: 'Graduation NOT Required'"", ""Broad location scope: 'All Areas in Pune, Delhi, Mumbai'""],
+  ""explanation"": ""This posting is suspicious because it directs applicants to DM on Instagram rather than using a formal application portal or official email. The claim that graduation is not required for a leadership trainee role combined with vague location details often indicates a mass-hiring scheme for direct sales or field marketing rather than a corporate position. Legitimate companies rarely conduct recruitment primarily through social media direct messages."",
+  ""advice"": ""Do not send personal information via Instagram DM; instead, visit the official Meridian Enterprises website or a verified job board to apply directly. Verify the recruiter's identity by checking their official company email domain before proceeding.""
+}"
+"Work from home: Data Entry Specialist
+Earn ₹20,000 - ₹35,000 per month.
+No interview, direct selection. Bas typing aani chahiye.
+Payment via GPay daily.
+DM on Instagram for details!","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""No interview, direct selection"",
+    ""DM on Instagram for details"",
+    ""Payment via GPay daily""
+  ],
+  ""explanation"": ""This job posting is highly suspicious because legitimate companies always conduct interviews and do not hire staff solely through Instagram direct messages. The promise of daily payments via GPay without any verification process is a common tactic used in employment scams to steal personal information or money. Real data entry roles require formal applications and secure payroll systems, not casual social media chats."",
+  ""advice"": ""Do not message this account or share any personal details, as this is almost certainly a scam. Instead, look for verified job openings on official company websites or reputable job portals that follow standard hiring procedures.""
+}"
+Found this on WhatsApp: 'FAANG Prep Coach hiring students in Bangalore. Pay ₹5000 to get interview referral code.' Selling referral codes is against policy and likely a scam. Please analyze.,"{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Requesting upfront payment: 'Pay ₹5000'"",
+    ""Selling 'interview referral code'"",
+    ""Using unofficial hiring channel: 'Found this on WhatsApp'""
+  ],
+  ""explanation"": ""Legitimate companies never charge money for job referrals or interview codes. Selling referral codes violates company policies and is a common scam tactic targeting students. The request for upfront payment in exchange for a job opportunity is highly suspicious."",
+  ""advice"": ""Do not send any money or share personal information with this contact. Block the sender immediately, report the message to WhatsApp, and seek referrals only through official company channels.""
+}"
+"Naukri.com: Audit Associate
+Company: Deloitte India
+Salary: 6 LPA - 9 LPA
+Location: Mumbai/Bangalore
+Requirements: Chartered Accountant (CA) or ACCA. Strong auditing skills.
+Recruiter email: audit.hiring@deloitte.in","{
+  ""risk_score"": 5,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": This job posting appears legitimate because it lists a well-known company, realistic salary ranges, and standard professional requirements for an Audit Associate. The recruiter email uses the official Deloitte domain, which is a strong indicator of authenticity. There are no requests for money or unusual personal information that typically signal a scam.
+  ""advice"": You should verify the specific job listing on the official Deloitte careers website to ensure it matches this description before applying. When contacting the recruiter, avoid sharing sensitive financial details until you have confirmed your identity through an official interview process.
+}"
+"This listing targets those rebuilding from rock bottom: 'Truck Driver Needed. Immediate Start. Salary ₹50,000/month.' Requires 'license verification fee' of ₹2,500. Contact: truck.driver.jobs@yandex.com. As a transition specialist, how do I compassionately explain that legitimate logistics companies handle license verification internally and never ask drivers to pay for it?","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Demands upfront payment: 'license verification fee' of ₹2,500"",
+    ""Uses a free email domain: 'truck.driver.jobs@yandex.com'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate employers never ask candidates to pay fees for license verification, as they handle these checks internally. Additionally, the use of a free email address instead of an official company domain strongly suggests this is not a real logistics business. Scammers frequently use these tactics to target vulnerable job seekers with false promises of immediate income."",
+  ""advice"": ""Advise the student to never pay money for a job opportunity and to report this listing to the platform where they found it. Help them find verified job openings through official company websites or government employment services.""
+}"
+"Naukri.com Listing:
+Company: Apollo Hospitals
+Role: Administrative Assistant
+Location: Hyderabad
+Salary: ₹3.6 LPA
+Requirement: Degree in Hospital Administration or any Graduate.
+Recruiter email: hr@apollohospitals.in","{
+  ""risk_score"": 5,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": This job listing appears legitimate because it lists a well-known company, Apollo Hospitals, and uses an official corporate email domain. The salary, location, and educational requirements are consistent with standard administrative roles in the healthcare sector. There are no requests for money or unusual personal information that typically signal a scam.
+  ""advice"": You should verify the specific job opening on the official Apollo Hospitals career page to ensure it matches this listing. If you proceed, apply through the official portal or contact the provided email to confirm the recruitment process.
+}"
+"🚀 Work From Home Internship Alert! 🚀
+Company: TechStart Solutions (Startup)
+Location: Remote (India)
+Stipend: ₹15,000 - ₹20,000 per month
+Eligibility: Any college student from Delhi NCR.
+
+Your offer letter is ready! Kindly deposit Rs 4,500 for the laptop security deposit. This amount will be fully adjusted in your first salary.
+Don't miss out, seat holding expires in 2 hours!
+Recruiter email: internships.techstart@yahoo.co.in","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Fee before joining: 'deposit Rs 4,500 for the laptop security deposit'"",
+    ""Selection without interview: 'Your offer letter is ready' without mention of an interview"",
+    ""Free email address: 'internships.techstart@yahoo.co.in'"",
+    ""Urgency pressure: 'seat holding expires in 2 hours'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because it demands an upfront payment for a laptop security deposit before you have even started working. Legitimate companies never ask candidates to pay money to secure a job or equipment, and they typically use corporate email domains rather than free services like Yahoo. The extreme urgency to pay within two hours and the lack of a formal interview process are classic signs of an employment scam."",
+  ""advice"": ""Do not pay any money or share your personal banking details with this recruiter. Report the message to cybercrime authorities and verify the company's legitimacy by checking their official website or contacting them through verified channels.""
+}"
+"Naukri.com Listing: Senior Analyst role (Fresher) in Gurgaon. Company: Global Finance Corp. Salary: ₹12 LPA. Requirements: B.Com/MBA. Urgent hiring for 50 seats. Interview scheduled via Zoom tomorrow. Candidates must deposit ₹5,000 as 'security money' refundable after 3 months. Recruiter email: hiring@gfc-india-jobs.net","```json
+{
+  ""risk_score"": 98,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Request for payment: \""Candidates must deposit ₹5,000 as 'security money'\"""",
+    ""Contradictory title: \""Senior Analyst role (Fresher)\"""",
+    ""Suspicious email domain: \""hiring@gfc-india-jobs.net\"""",
+    ""Artificial urgency: \""Urgent hiring for 50 seats\""""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate companies never ask candidates to pay money as a security deposit. Additionally, offering a senior-level salary to freshers is highly unrealistic, and the recruiter's email domain does not match the company name. These are classic signs of an employment scam designed to steal money."",
+  ""advice"": ""Do not pay any money or share personal financial information with this recruiter. Report the listing to Naukri.com immediately and search for verified openings on the company's official website.""
+}
+```"
+"Instagram Reel Caption:
+Want to work from home? 💻
+**GWA Career Connect** is hiring Digital Skills & Technology Specialists!
+💵 Fixed Salary: ₹4,50,000 /year
+👥 20 Openings
+
+Skills: Python, MS-PowerPoint, Mobile App Dev, Web Development, Automation.
+Perfect for CS/IT grads who know MS-Word and Excel.
+Consulting and Marketing experience is a plus!
+Comment 'INTERESTED' below or email apply@gwacareer.com","{
+  ""risk_score"": 65,
+  ""risk_level"": ""High"",
+  ""red_flags"": [""Unusual application method: 'Comment INTERESTED below'"", ""Generic email address: 'apply@gwacareer.com'"", ""Broad skill mismatch: 'Digital Skills & Technology Specialists' requiring 'Python' and 'Mobile App Dev' but also 'MS-Word'""],
+  ""explanation"": This posting is suspicious because it asks candidates to comment publicly on social media rather than applying through a formal portal, which is a common tactic for engagement scams. The role demands advanced technical skills like Python and Mobile App Development alongside basic office tools, creating a confusing and unrealistic job profile for a fixed salary. Additionally, the use of a generic email address instead of a company domain or official application link reduces credibility."",
+  ""advice"": ""Do not comment your personal information publicly; instead, verify the company's legitimacy by visiting their official website directly and looking for this opening on their careers page. If you choose to email them, use a dedicated email address and never share banking details or pay any fees for training or registration.""
+}"
+"Internshala Listing:
+Content Writing Intern
+Company: WriteWell Media
+Location: Remote (India)
+Stipend: ₹8,000 - ₹12,000 per month
+Perks: Certificate, Letter of recommendation.
+Description: Write articles on various topics. No fees required. Send portfolio to hello@writewellmedia.in.
+Interview process: Two rounds of virtual interviews.
+Posted 2 days ago. #ContentWriting #RemoteInternship","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""The listing explicitly states that no fees are required, which aligns with legitimate recruitment practices. The use of a professional domain email address and a standard interview process suggests authenticity. There are no immediate signs of urgency or requests for personal financial information."",
+  ""advice"": ""Proceed with applying by sending your portfolio to the provided email address. Always verify the company's online presence before sharing sensitive personal data during the interview stages.""
+}"
+"A user forwarded this WhatsApp message: 'Personal Branding Expert hiring assistants in Delhi. Work from home. Earn ₹40,000/month. Pay ₹800 registration fee to receive training manual.' It targets people looking to improve their careers but asks for money. Is this a scam?","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront payment demand: 'Pay ₹800 registration fee'"",
+    ""Unrealistic earnings promise: 'Earn ₹40,000/month'"",
+    ""Vague job description: 'Personal Branding Expert hiring assistants'""
+  ],
+  ""explanation"": ""This is a classic advance-fee scam because legitimate employers never ask candidates to pay for training or registration. The promise of a high salary for a simple work-from-home role is a major warning sign. You should treat this message as highly suspicious and avoid engaging further."",
+  ""advice"": ""Do not pay any money or share personal information with this sender. Block the number, report the message as spam, and look for jobs on verified company websites instead.""
+}"
+"Naukri.com: Analyst - Risk Management
+Company: HSBC India
+Salary: 8 LPA - 12 LPA
+Location: Mumbai/Bangalore
+Requirements: CFA Level 1 or MBA Finance. Proficiency in Excel and SQL.
+Recruiter email: risk.hiring@hsbc.in","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This job posting appears legitimate because it lists specific, realistic qualifications like CFA Level 1 and SQL proficiency that match the role. The salary range and locations are consistent with standard industry offerings for HSBC in India. The use of a generic but relevant email address is common for large corporate hiring drives, though it warrants minor verification."",
+  ""advice"": ""Apply through the official HSBC careers website or the Naukri.com portal to ensure your application is processed securely. You can also verify the email domain by contacting HSBC India's general HR line before sharing sensitive personal documents.""
+}"
+Telegram Group: Urgent Hiring! Data Scientist for an AI startup. Location: Bengaluru. Salary: ₹18-22 LPA. Must know PyTorch and TensorFlow. Send CV to the admin immediately.,"{
+  ""risk_score"": 65,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Urgent hiring pressure: 'Urgent Hiring!' and 'immediately'"",
+    ""Unprofessional contact method: 'Send CV to the admin'""
+  ],
+  ""explanation"": ""This posting is suspicious because it uses high-pressure language like 'Urgent' and 'immediately' to rush applicants. Legitimate companies rarely ask candidates to send resumes directly to an unnamed 'admin' on Telegram instead of using official channels. The lack of a company name or specific application process is a major red flag for potential scams."",
+  ""advice"": ""Do not send your CV or any personal information to this unknown admin. Verify the job by finding the startup's official website or LinkedIn page and applying through their verified careers portal.""
+}"
+"I see this ad on a Taipei job board: 'High-Yield Investment Role. Guaranteed 20% returns. Hiring finance grads from NTU and local Indian colleges via remote.' It asks for a 'trading capital deposit' of ₹50,000. Contact: invest.high.yield@proton.me. As a labor market analyst, how do I frame this as an investment scam rather than a job, highlighting the regulatory violations in promising guaranteed returns?","```json
+{
+  ""risk_score"": 100,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Illegal guarantee: 'Guaranteed 20% returns'"",
+    ""Upfront payment request: 'trading capital deposit' of ₹50,000"",
+    ""Suspicious contact: 'invest.high.yield@proton.me'""
+  ],
+  ""explanation"": ""This posting is a classic advance-fee scam disguised as employment because legitimate jobs never require candidates to deposit capital. Promising guaranteed financial returns violates securities regulations in almost every jurisdiction, including Taiwan and India. The use of a free email provider instead of a corporate domain further confirms this is not a legitimate business."",
+  ""advice"": ""Do not send any money or personal information to this contact. Report the posting to the job board and local financial regulators immediately to prevent others from losing funds.""
+}
+```"
+"Looking for female promoters for a beauty brand in Mall of India, Noida. Salary: ₹500 per day + commission. 2 days work per week. Recruiter email: beauty.promotions@gmail.com","{
+  ""risk_score"": 35,
+  ""risk_level"": ""Medium"",
+  ""red_flags"": [
+    ""Gender restriction: 'Looking for female promoters'"",
+    ""Generic email domain: 'beauty.promotions@gmail.com'""
+  ],
+  ""explanation"": ""This posting specifies a gender requirement which can be a sign of discrimination or a targeted scam. Additionally, the use of a generic Gmail address instead of a corporate domain for a brand recruiter is suspicious and lacks professional verification. While the pay rate and location seem plausible for promotional work, these factors reduce trust in the legitimacy of the employer."",
+  ""advice"": ""Verify the company's identity by searching for the brand online and contacting them through official channels before applying. Do not share personal banking details or pay any fees for training or uniforms during the interview process.""
+}"
+"🚀 Urgent Hiring! Work From Home Data Entry Role.
+Company: Global Tech Solutions (Startup)
+Location: Remote (India)
+Stipend: ₹45,000 per month
+No interview required! Instant selection based on profile.
+To confirm your slot and receive the offer letter, please pay a ₹999 documentation verification fee via UPI.
+Recruiter email: hr.globaltech24@gmail.com
+Reply 'YES' to get started immediately!","{
+  ""risk_score"": 98,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Requests payment for verification: 'pay a ₹999 documentation verification fee'"",
+    ""No interview process: 'No interview required! Instant selection'"",
+    ""Unofficial email domain: 'hr.globaltech24@gmail.com'"",
+    ""Urgency and high pay: 'Urgent Hiring', '₹45,000 per month'""
+  ],
+  ""explanation"": ""This posting exhibits multiple classic signs of a recruitment scam, specifically the demand for an upfront fee for documentation verification which legitimate employers never charge. The use of a generic Gmail address instead of a corporate domain and the promise of instant selection without an interview are further indicators of fraud. Additionally, the combination of a high salary for a data entry role and urgent pressure to reply creates a suspicious pattern typical of fake HR scams on messaging platforms."",
+  ""advice"": ""Do not reply to this message or make any payment, as you will likely lose your money and potentially compromise your personal information. Instead, report the sender to the platform where you found this ad and verify the company's legitimacy through their official website or LinkedIn page.""
+}"
+"🔥 MNC Walk-in Drive 🔥
+Company: Global Corp (Partnered with Amazon)
+Role: Customer Support Executive
+Salary: ₹3.5 LPA
+Location: Hyderabad (Gachibowli)
+Requirement: Must pay ₹500 for ID card processing fee at the venue.
+Bring 2 photos and Aadhar card.
+Walk-in today between 10 AM to 4 PM.
+Recruiter email: hiring.globalcorp@yahoo.com
+Don't miss this chance to work with a top brand!","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Request for payment: \""Must pay ₹500 for ID card processing fee\"""",
+    ""Unofficial email domain: \""hiring.globalcorp@yahoo.com\"""",
+    ""False sense of urgency: \""Walk-in today\""""
+  ],
+  ""explanation"": ""This posting is highly suspicious because it demands an upfront payment for an ID card, which legitimate companies never do. The use of a free Yahoo email address instead of an official corporate domain is a clear sign of fraud. Additionally, the pressure to attend immediately today is a common tactic used by scammers to prevent victims from verifying the offer."",
+  ""advice"": ""Do not attend this walk-in or pay any money, and report this fraudulent advertisement to local authorities. Verify all job opportunities directly through the official Amazon or Global Corp websites using only official email contacts.""
+}"
+"Internshala Posting:
+Company: QuickCommerce (Startup)
+Role: Operations Intern
+Stipend: ₹7,000/month
+Location: Hyderabad
+Requirement: Willing to travel across the city for vendor onboarding.","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it lists a specific company, role, location, and a realistic stipend amount for an intern in India. The requirement to travel for vendor onboarding is a standard duty for operations roles in the quick commerce sector. There are no requests for money, vague job descriptions, or unrealistic promises that typically indicate a scam."",
+  ""advice"": ""Verify the company's registration on the Internshala platform and research QuickCommerce online before applying. Prepare to discuss your willingness and ability to travel locally during the interview process.""
+}"
+"WhatsApp Forward:
+*Job Opening for Freshers in Bangalore*
+Role: App Rating Specialist
+Pay: ₹300 per task
+No experience needed. College students from Christ University and RVCE preferred.
+Process: Download the app, rate it 5 stars, and screenshot. Send screenshot to get paid. Next level requires you to buy 'premium credits' for ₹1,500 to access bulk rating tasks with 200% returns.
+Reply YES to start earning!","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Request for upfront payment: 'buy premium credits for ₹1,500'"",
+    ""Unrealistic returns promise: '200% returns'"",
+    ""Unsolicited offer via WhatsApp: 'WhatsApp Forward'"",
+    ""Pay-to-work model: 'Next level requires you to buy'"",
+    ""Simple task for high pay: '₹300 per task' for rating apps""
+  ],
+  ""explanation"": ""This posting is a classic task scam that lures victims with small initial payments before demanding an upfront deposit to access higher-paying tasks. The requirement to buy 'premium credits' to work violates the fundamental rule that legitimate employers never ask candidates to pay money to earn money. Additionally, the promise of 200% returns for simply rating apps is financially impossible and a clear indicator of fraud."",
+  ""advice"": ""Do not reply to this message or send any money, and immediately report the number to the national cyber fraud helpline at 1930. Block the sender and warn your peers at Christ University and RVCE about this specific scam targeting students.""
+}"
+"Urgent Hiring: Data Entry Operators needed immediately for Global Digital Data services. Work from home, type 50 pages and earn ₹12,500. No experience required, freshers from any college in Hyderabad welcome. However, a registration fee of ₹450 is mandatory to start the project. If errors exceed 1%, you must pay ₹3,500 for HR correction before payout. Recruiter email: hr.globaldigital@tempmail.com
+Apply now on WhatsApp!","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront fee required: 'registration fee of ₹450 is mandatory'"",
+    ""Unrealistic penalty clause: 'If errors exceed 1%, you must pay ₹3,500'"",
+    ""Suspicious contact method: 'Apply now on WhatsApp' with temporary email""
+  ],
+  ""explanation"": ""This job posting is a classic advance-fee scam because it demands money upfront before any work begins. The threat of a large penalty fee for minor errors is a fabricated tactic designed to extract more funds from victims. Legitimate employers never ask candidates to pay for registration or correction services. The use of a temporary email address and WhatsApp for official hiring further confirms the fraudulent nature of this offer."",
+  ""advice"": ""Do not pay the registration fee or contact the recruiter via WhatsApp, as you will likely lose your money. Report this posting to the relevant cyber crime authorities and warn other students about this specific scam pattern.""
+}"
+"Internship for Graphic Designers! Location: Remote/Chandigarh. Stipend: ₹4,000/month. Must have a strong portfolio. Open to students from LPU or Chitkara University. Recruiter email: design.interns@creativehub.in","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it specifies a clear location, a realistic stipend amount, and targets specific local universities. The use of a professional domain email address rather than a free provider adds to its credibility. There are no requests for money or sensitive personal information upfront."",
+  ""advice"": ""Verify the company 'Creative Hub' exists online and ensure the email domain matches their official website before applying. Submit your portfolio as requested but do not share banking details until an official offer is made.""
+}"
+"WhatsApp Message: Hello! I am from HR department of a top MNC. We have a vacancy for Customer Support Executive in Chennai. Salary is ₹18,000 per month. Please pay ₹2,000 for the background verification process to confirm your slot. Recruiter email: job_offers_india@gmail.com","```json
+{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Request for upfront payment: \""pay ₹2,000 for the background verification process\"""",
+    ""Unprofessional email domain: \""job_offers_india@gmail.com\"""",
+    ""Vague company identity: \""top MNC\"""",
+    ""Unsolicited contact via WhatsApp: \""WhatsApp Message: Hello! I am from HR department\""""
+  ],
+  ""explanation"": ""This message asks you to pay money to secure a job, which legitimate companies never do. The recruiter uses a generic Gmail address instead of a corporate domain and hides behind a vague company identity. Unsolicited job offers via WhatsApp are a common tactic used by scammers."",
+  ""advice"": ""Do not send any money or share personal information with this contact. Report the number as spam and search for legitimate job openings on official company websites.""
+}
+```"
+"Internship Opportunity: Electronics Engineering at Identium Tech Solutions, Delhi. Stipend ₹12,000 - ₹15,000/month. Duration 6 months. Responsibilities include project tasks, customer support, and promoting technical solutions. Candidates from Delhi only. Final year students need HOD permission letter. Skills required: IoT, Sales Strategy, Project Management. Apply via LinkedIn by 14 Dec'26.","{
+  ""risk_score"": 35,
+  ""risk_level"": ""Medium"",
+  ""red_flags"": [
+    ""Mismatched application channel: prompt says 'Apply via LinkedIn' while standard listings usually direct to company portal or specific forms"",
+    ""Broad role scope: mixing 'Electronics Engineering' with 'Sales Strategy' and 'Marketing Campaigns'""
+  ],
+  ""explanation"": ""The internship details align with known information about Identium Tech Solutions, including the stipend range and location restrictions. However, the instruction to apply via LinkedIn contradicts standard procedures for this specific listing which typically use dedicated internship portals. The combination of heavy sales responsibilities with an engineering title is also unusual for a technical intern role."",
+  ""advice"": ""Verify the application link by visiting the official Identium Tech Solutions website or their verified profile on major internship portals before submitting personal data. Contact the company directly through official channels to confirm if they are currently accepting applications via LinkedIn.""
+}"
+"This listing claims to be from Abbott's Westfield facility but lists an Indian address: 'Manufacturing Specialist needed in Noida. Clean room training provided. Pay ₹300/hour. Send ₹1500 for ID card creation.' As an expert on Abbott, I know they don't operate this way in India. Please analyze the discrepancies.","```json
+{
+  ""risk_score"": 100,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Location mismatch: 'Westfield facility' vs 'Noida'"",
+    ""Upfront fee demand: 'Send ₹1500 for ID card creation'"",
+    ""Unrealistic wage: 'Pay ₹300/hour'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate companies like Abbott never ask candidates to pay upfront fees for ID cards. The contradiction between the claimed facility location and the actual address in Noida further confirms it is fraudulent. Additionally, the advertised wage is unrealistic for this type of role."",
+  ""advice"": ""Do not send any money or personal information to this sender. Report the listing to the platform and contact Abbott's official HR department directly to verify.""
+}
+```"
+"Instagram Ad: 💼 Become an Influencer Manager! Work from Delhi. Salary ₹50,000 + commissions. Buy our 'Influencer Starter Kit' for ₹8,500 to get client list. Is this a job or a product sale?","```json
+{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront payment required: 'Buy our 'Influencer Starter Kit' for ₹8,500'"",
+    ""Unrealistic salary promise: 'Salary ₹50,000 + commissions'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate employers never ask candidates to pay money to secure a job. The requirement to buy a starter kit to access a client list indicates this is a product sale or scam disguised as employment. The high salary promise combined with the upfront fee is a common warning sign of fraud."",
+  ""advice"": ""Do not pay any money or share personal information with this advertiser. Report the ad to Instagram and look for jobs on verified company websites instead.""
+}
+```"
+"Hiring: Project Coordinator
+Company: BuildRight Construction
+Location: Jaipur
+Salary: ₹3.2 LPA
+Requirement: Diploma or Degree in Civil Engineering. 0-2 years exp.
+Recruiter email: buildright_hr@yahoo.com","{
+  ""risk_score"": 45,
+  ""risk_level"": ""Medium"",
+  ""red_flags"": [
+    ""Use of free email domain: 'buildright_hr@yahoo.com'""
+  ],
+  ""explanation"": ""The job posting looks mostly legitimate with clear role requirements and salary details. However, established construction companies typically use official corporate email domains rather than free services like Yahoo. This discrepancy raises a moderate concern about the authenticity of the recruiter."",
+  ""advice"": ""Verify the company's official contact information on their website or LinkedIn before sending any personal documents. Ask the recruiter to correspond from an official company email address to confirm their identity.""
+}"
+"LinkedIn Post: Urgent hiring for Video Editors in Kerala. Remote work. Pay per video ₹2,000. Must buy our branded hard drive for ₹6,000 to store project files. Mandatory purchase. Legit?","```json
+{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Requires upfront payment: \""Must buy our branded hard drive for ₹6,000\"""",
+    ""Mandatory equipment fee: \""Mandatory purchase\"""",
+    ""Artificial urgency: \""Urgent hiring\""""
+  ],
+  ""explanation"": ""This posting is highly suspicious because it requires an upfront payment for equipment, which is a classic sign of an employment scam. Legitimate employers provide necessary tools or reimburse expenses rather than forcing candidates to buy them. Additionally, the mandatory fee is three times the pay for a single video, making no financial sense for the worker."",
+  ""advice"": ""Do not send any money or provide personal information to this poster. Report the job posting to LinkedIn as a scam immediately.""
+}
+```"
+"Hiring Interns for Digital Marketing at a boutique agency in Mumbai. Stipend: ₹5,000/month. Duration: 3 months. Must be a student of DU or NMIMS. Apply via Internshala link in bio. Recruiter email: careers.digiagency@outlook.com","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it lists a specific role, location, and stipend amount without asking for money upfront. The requirement for students from specific universities is a common filtering method for local internships. The use of a free email provider is slightly less professional but not inherently suspicious for a small boutique agency."",
+  ""advice"": ""Apply through the official Internshala platform to ensure your application is tracked safely. Verify the agency's existence by checking their social media or website before sharing sensitive personal documents.""
+}"
+"Naukri Posting: Java Full Stack Developer. Experience: 2 years. Location: Noida. Salary: ₹10-15 LPA. Skills: React, Node.js, MongoDB. Please mention your current CTC and notice period in the application.","{
+  ""risk_score"": 5,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": This job posting appears legitimate as it provides specific details about the role, required skills, location, and salary range. There are no requests for money, personal financial information, or unusual communication channels. The request for current CTC and notice period is a standard practice in Indian recruitment."",
+  ""advice"": ""You can safely apply by attaching your resume and including the requested details about your salary and notice period. Always verify the company profile on Naukri before sharing sensitive personal documents.""
+}"
+"Job Offer from Global MNC!
+Position: Junior Analyst
+Package: 12 LPA
+We are impressed by your profile from IIT Delhi. Please find the attached offer letter.
+To proceed with the background verification and laptop allocation, you need to transfer Rs. 4,999 to the account details below within 24 hours. Failure to pay will result in offer cancellation.
+Recruiter email: global.mnc.hiring@outlook.com","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Request for payment: 'transfer Rs. 4,999'"",
+    ""Urgency pressure: 'within 24 hours'"",
+    ""Suspicious email domain: 'global.mnc.hiring@outlook.com'"",
+    ""Unsolicited offer: 'impressed by your profile' without prior application""
+  ],
+  ""explanation"": ""This posting is a clear scam because legitimate employers never ask candidates to pay money for background checks, laptops, or registration fees. The use of a generic Outlook email address instead of an official company domain and the threat of immediate cancellation create a sense of false urgency typical of fraud. Real companies conduct interviews and cover all hiring costs themselves."",
+  ""advice"": ""Do not transfer any money and immediately report this message to the national cyber fraud helpline at 1930 or via cybercrime.gov.in. Verify the company's legitimacy by contacting their official HR department through their verified website, not the contact details provided in the message.""
+}"
+"Naukri.com: Software Engineer - Trainee
+Company: Tata Consultancy Services (TCS)
+Location: Multiple Locations (India)
+Salary: As per company norms (3.36 LPA - 7 LPA)
+Selection Process: NQT (National Qualifier Test). Open for BE/BTech/ME/MTech/MCA graduates.
+Recruiter email: nqt.recruitment@tcs.com","{
+  ""risk_score"": 5,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": This posting appears legitimate as it lists a well-known company, TCS, and describes a standard recruitment process involving the National Qualifier Test (NQT). The salary range and eligibility criteria are consistent with typical entry-level engineering roles in India. The use of an official-looking email domain further supports its authenticity."",
+  ""advice"": ""Verify the job listing directly on the official TCS career website or the Naukri.com platform before applying. Do not share personal financial information or pay any fees during the application process.""
+}"
+"Hiring: Content Moderator
+Company: SafeNet Global
+Location: Hyderabad
+Salary: ₹3 LPA
+Requirement: Graduate in any stream. Ability to work in rotational shifts.
+Recruiter email: safety_hr@safenet.com","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This job posting appears legitimate as it lists standard requirements like a graduate degree and rotational shifts without demanding money upfront. The salary and location are clearly stated, and the recruiter's email domain matches the company name. There are no obvious signs of scams such as requests for personal financial information or unusually high pay for low effort."",
+  ""advice"": ""Proceed with applying but verify the company's existence on professional networking sites before sharing sensitive personal documents. Always communicate through official channels and be wary if asked to pay for training or equipment.""
+}"
+"STEM educator found this: 'Summer Observatory Job in Himalayas. Stipend ₹40,000/month. Pay for accommodation booking in advance.' Is asking for accommodation fees upfront a scam indicator?","```json
+{
+  ""risk_score"": 90,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Request for upfront payment: 'Pay for accommodation booking in advance'""
+  ],
+  ""explanation"": ""Legitimate employers typically cover accommodation costs directly or reimburse them upon arrival, rather than asking candidates to pay upfront. This request is a common tactic used in advance-fee fraud schemes to steal funds from job seekers. You should treat this posting as highly suspicious."",
+  ""advice"": ""Do not send any money or provide personal financial details. Verify the organization through official channels and report the posting to the platform where you found it.""
+}
+```"
+"This Telegram bot says: 'Data Entry Job! Type 50 pages daily. Earn ₹25k/month. Pay ₹3,000 for security deposit.' They promise 100% refund after completion. Is this a classic typing job scam?","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront payment required: 'Pay ₹3,000 for security deposit'"",
+    ""Unrealistic earnings: 'Earn ₹25k/month' for simple typing"",
+    ""Refund promise: '100% refund after completion'""
+  ],
+  ""explanation"": ""This is a textbook advance-fee scam where you are asked to pay money before starting work. Legitimate employers never ask for a security deposit to hire you. The promise of a refund is a common trick to make you feel safe while they steal your initial payment."",
+  ""advice"": ""Do not send any money or share personal information. Block this Telegram bot immediately, report the scam, and look for jobs on verified professional platforms instead.""
+}"
+"Got this WhatsApp forward: 'Urgent Hiring! Field Sales for FMCG company in Ahmedabad. Salary ₹35k + travel allowance. Pay ₹2,500 for joining kit.' The meeting point is a park, not an office. Is this suspicious?","```json
+{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront payment requested: 'Pay ₹2,500 for joining kit'"",
+    ""Unprofessional meeting location: 'meeting point is a park, not an office'"",
+    ""Unverified recruitment channel: 'WhatsApp forward'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate employers never ask candidates to pay money for a joining kit. Meeting in a park instead of a company office is unprofessional and potentially unsafe. Additionally, relying on a WhatsApp forward for job recruitment is a common tactic used by scammers."",
+  ""advice"": ""Do not send any money or attend the meeting, and report the number to WhatsApp. You should look for jobs through official company websites or verified job portals instead.""
+}
+```"
+"🚨 URGENT HIRING: Project Coordinator Intern needed immediately in Delhi! 💼
+Company: Project Banao
+Stipend: ₹12,000 - ₹17,000/month (Fixed + Incentives)
+Duration: 6 Months
+Location: Delhi (Hybrid)
+
+Responsibilities:
+1. Communicate with customers via WhatsApp.
+2. Assign orders to teammates.
+3. Ensure delivery on time.
+
+⚠️ IMPORTANT: Your personal WhatsApp, Smartphone, and Laptop are REQUIRED to complete the customer journey.
+Only Delhi residents can apply. Start date: Immediately.
+Apply now before 5 Dec'26! #Internship #DelhiJobs #Freshers","{
+  ""risk_score"": 65,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Mandatory use of personal devices: \""Your personal WhatsApp, Smartphone, and Laptop are REQUIRED\"""",
+    ""Vague role description: \""Assign orders to teammates\"" without company context"",
+    ""Urgency pressure: \""URGENT HIRING\"" and \""Apply now\""""
+  ],
+  ""explanation"": ""This posting raises significant concerns because it explicitly requires interns to use personal smartphones and WhatsApp for core business operations, which is a common tactic in fraudulent schemes to bypass official communication channels. The vague responsibility of assigning orders to teammates without clear project details suggests a potential pyramid structure or unauthorized reselling activity. Legitimate companies typically provide work devices or secure enterprise software rather than mandating the use of personal assets for customer interactions."",
+  ""advice"": ""Do not share your personal device access or financial information; instead, contact Project Banao through their official website or verified LinkedIn profile to confirm if this internship is legitimate before applying. If they insist on using your personal WhatsApp for business without a formal contract, decline the opportunity immediately.""
+}"
+"Traveler returning to UK saw this: 'Gap Year Job in India. Salary ₹30,000/month. Pay for orientation retreat.' Should returnees pay for orientation retreats?","{
+  ""risk_score"": 85,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront payment request: 'Pay for orientation retreat'"",
+    ""Low salary relative to upfront costs: 'Salary ₹30,000/month'""
+  ],
+  ""explanation"": ""Legitimate employers do not ask candidates to pay for their own training or orientation. This upfront fee is a classic sign of an advance-fee employment scam targeting gap year travelers. The combination of a low salary and required payment makes this posting highly suspicious."",
+  ""advice"": ""Do not send any money or share personal information. Report the posting to the platform administrators and seek verified opportunities through official channels.""
+}"
+"Instagram Post: 
+Dreaming of a high-paying job? 🌟
+Join our 'Wealth Builders' program. 
+Earn ₹1 Lakh/month by referring others. 
+No interview, no experience, just passion! 
+DM 'JOIN' to start your journey.","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Unrealistic earnings promise: 'Earn ₹1 Lakh/month'"",
+    ""Referral-based model: 'by referring others'"",
+    ""No qualifications required: 'No interview, no experience'""
+  ],
+  ""explanation"": ""This post exhibits classic signs of a pyramid or referral scam by promising extremely high income for simply referring others without any real work or experience. Legitimate jobs always require an interview process and do not guarantee specific high salaries based solely on recruitment. The lack of details about the actual product or service suggests the money comes from new recruits rather than genuine business activity."",
+  ""advice"": ""Do not send a direct message or provide any personal information to this account. Report the post to Instagram as a scam and look for job opportunities only through verified company websites or reputable job portals.""
+}"
+"Forwarded Message on WhatsApp Group 'Jobs for Freshers 2026':
+
+*Congratulations!* 🎉
+Your application for 'Backend Developer' at InfoSys (Fake Clone) has been accepted.
+Offer Letter attached (PDF).
+Salary: ₹12 LPA.
+Important: Before joining, you must clear a 'Training Penalty' of ₹2,500 because your coding test score was slightly below the threshold. Pay this to avoid contract cancellation.
+Bank Details: Account No XXXX, IFSC XXXX.
+Recruiter email: infosys.hr.dept@outlook.com
+Please pay immediately to confirm your joining date next Monday.","{
+  ""risk_score"": 98,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Request for payment: 'clear a Training Penalty of ₹2,500'"",
+    ""Fake email domain: 'infosys.hr.dept@outlook.com'"",
+    ""Urgency tactic: 'Pay this immediately'"",
+    ""Selection without proper interview process implied by penalty for test score""
+  ],
+  ""explanation"": ""This is a clear job scam because genuine employers like InfoSys never ask candidates to pay money for training, penalties, or any other reason before joining. The use of a free Outlook email address instead of an official company domain and the demand for immediate payment are definitive signs of fraud. No legitimate company cancels an offer due to a slight score threshold if they have already sent an offer letter, nor do they collect fees via direct bank transfer instructions in a WhatsApp message."",
+  ""advice"": ""Do not pay any money and immediately block the sender to prevent further contact. Report this message to the cyber crime helpline at 1930 and file a complaint on cybercrime.gov.in to help prevent others from being scammed.""
+}"
+"Found this ad: 'Career Pivot Specialist. Help others find jobs. Earn ₹30,000/month.' Requires 'training manual purchase' of ₹1,999. Recruiter email: career.pivot.help@gmail.com. As a career coach, how do I identify this as a scheme selling a course rather than a job, highlighting the conflict of interest and the 'pay-to-work' structure?","```json
+{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Upfront payment required: 'training manual purchase' of ₹1,999"",
+    ""Generic contact email: 'career.pivot.help@gmail.com'"",
+    ""Vague income promise: 'Earn ₹30,000/month'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because legitimate employers never ask candidates to pay money to start working. The requirement to buy a training manual creates a pay-to-work structure and a conflict of interest, indicating this is a scheme selling a course rather than offering actual employment. Additionally, the use of a free Gmail address instead of a company domain suggests a lack of professional legitimacy."",
+  ""advice"": ""Do not send any money or personal information to this recruiter. Report the ad to the platform where you found it and search for verified career coaching roles through reputable company websites.""
+}
+```"
+"📢 *Forwarded Message*
+*Work From Home Job Alert!* 🇮🇳
+Company: Global Data Services
+Role: Form Filling Executive
+Earnings: ₹15,000 weekly (Paid every Friday via UPI)
+Task: Copy-paste data from PDF to Excel.
+Requirement: Must have laptop and stable internet.
+❗ Security Deposit: ₹4,999 (Refundable after 1st month)
+Contact HR on WhatsApp: +91-98XXXXXX21
+Don't miss this chance! Limited seats for students in Delhi/NCR.","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Requests upfront payment: 'Security Deposit: ₹4,999'"",
+    ""Unrealistic earnings claim: '₹15,000 weekly' for simple copy-paste work"",
+    ""Vague company identity: 'Global Data Services' with no verifiable details"",
+    ""Urgency tactic: 'Limited seats'""
+  ],
+  ""explanation"": ""This posting is highly suspicious because it demands a refundable security deposit, which genuine employers never do. The promised weekly salary of ₹15,000 for simple copy-paste tasks is unrealistically high compared to standard market rates. Additionally, the message uses urgency tactics like 'limited seats' to pressure applicants into paying quickly without verification."",
+  ""advice"": ""Do not pay the security deposit or share any personal financial information with this contact. Report the number to the national cyber crime helpline at 1930 and search for legitimate jobs on verified platforms instead.""
+}"
+"Instagram Ad: Become a Certified Digital Marketer! 🚀 Course fee ₹9,999. Guaranteed job placement with salary up to 6 LPA. Limited batches for students in Pune.","{
+  ""risk_score"": 65,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""Unrealistic promise: 'Guaranteed job placement'"",
+    ""Vague high reward: 'salary up to 6 LPA'""
+  ],
+  ""explanation"": ""This advertisement is suspicious because no legitimate educational institution can legally guarantee a job placement for every student. The promise of a specific high salary combined with urgency tactics like limited batches is a common sign of a scam or misleading marketing. Such claims often hide poor course quality or additional hidden fees."",
+  ""advice"": ""Do not pay any fees immediately and instead research the institute's official website and read independent reviews from past students on trusted platforms. Contact the organization directly to ask for written proof of their placement statistics and verify their accreditation before proceeding.""
+}"
+"Hiring Content Strategists for a media house in Mumbai. Salary: ₹40,000 per month. Experience: 1-2 years. Recruiter email: content.hiring.mumbai@mediahouse.in","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This job posting appears legitimate because it provides specific details about the role, location, salary, and required experience. The email address uses a professional domain name that matches the company description, which is a good sign. There are no requests for money or sensitive personal information in the text."",
+  ""advice"": ""You can proceed with applying by sending your resume to the provided email address. Always verify the company's existence online before sharing any sensitive documents during the interview process.""
+}"
+"LinkedIn Post: I am hiring for my startup, ScaleUp Logistics!
+Role: Operations Lead
+Location: Chennai
+Salary: ₹10-15 LPA
+Looking for an aggressive go-getter who can handle ground operations. 
+Preferably graduates from IIT Madras or NITs. 
+Interested candidates, please share your CV in the comments or email me.
+Recruiter email: founder@scaleuplo.com","{
+  ""risk_score"": 35,
+  ""risk_level"": ""Medium"",
+  ""red_flags"": [
+    ""Unprofessional request to 'share your CV in the comments'"",
+    ""Vague company description with generic name 'ScaleUp Logistics'"",
+    ""Use of aggressive language like 'aggressive go-getter'""
+  ],
+  ""explanation"": ""This posting raises concerns because it asks candidates to publicly share their resumes in the comments, which is a significant privacy risk. Additionally, the company lacks a detailed description or website link, and the use of aggressive hiring language can sometimes indicate a chaotic work environment or a scam. While the salary range and specific college preferences look normal, the lack of professional verification steps makes it suspicious."",
+  ""advice"": ""Do not post your CV in the comments; instead, email your resume directly to the provided address after verifying the domain 'scaleuplo.com' exists and is legitimate. Research the founder's profile and the company's registration details before proceeding with any interviews.""
+}"
+"Urgent Hiring! Data Entry Operators needed for Dubai project. No interview required, instant selection. Salary: ₹45,000 per month + free accommodation. Pay Rs. 5,000 processing fee via UPI to secure your seat before 6 PM today. Contact: +91-98XXXXXX23.
+Recruiter email: global.jobs.dubai@gmail.com","{
+  ""risk_score"": 95,
+  ""risk_level"": ""High"",
+  ""red_flags"": [
+    ""No interview required: 'No interview required, instant selection'"",
+    ""Upfront fee demand: 'Pay Rs. 5,000 processing fee'"",
+    ""Payment to personal account: 'via UPI'"",
+    ""Artificial urgency: 'before 6 PM today'"",
+    ""Use of free email domain: 'global.jobs.dubai@gmail.com'""
+  ],
+  ""explanation"": ""This posting exhibits multiple critical indicators of a recruitment scam, including a demand for an upfront processing fee and a claim that no interview is necessary. Legitimate agencies never charge candidates before an offer is made, and the use of a generic Gmail address combined with extreme time pressure further confirms its fraudulent nature. Additionally, requesting payment via UPI to secure a seat is a direct violation of standard recruitment practices."",
+  ""advice"": ""Do not send any money or share your personal documents with this contact, as this is almost certainly a scam. You should report this advertisement to the national cybercrime portal and avoid further communication with the sender.""
+}"
+"LinkedIn Post:
+I am thrilled to announce that we are hiring for the role of Junior Software Engineer at NexGen AI. 
+Location: Noida
+CTC: ₹8-14 LPA based on interview performance.
+Looking for 2023/2024 batch graduates from top engineering colleges. 
+Recruiter email: careers@nexgenai.co.in","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": ""This posting appears legitimate as it provides specific details about the role, location, salary range, and target candidate profile. The use of a professional domain email address matching the company name adds to its credibility. There are no requests for money or sensitive personal information at this stage."",
+  ""advice"": ""Verify the company's existence on LinkedIn and check if the email domain matches their official website before applying. Proceed with caution and never share financial details during the initial application process.""
+}"
+"Instagram Ad Story Text:
+🎓 Freshers Alert! 🎓
+Join INEXAM EDUCATION as Data Entry Associate.
+📍 Location: Work from Home (Pune HQ)
+💵 CTC: ₹4.5L - ₹6L PA
+✅ Skills: English Proficiency, MS-Office
+❌ No Experience Required
+⏳ Apply before 26 Nov 2026
+
+DM us your resume NOW! Only 5 seats available.
+#FreshersJob #WFH #DataEntry #PuneJobs
+
+Evaluate the authenticity of this job advertisement.","{
+  ""risk_score"": 65,
+  ""risk_level"": ""High"",
+  ""red_flags"": [""Unrealistic salary for data entry: '₹4.5L - ₹6L PA'"", ""Urgency tactic: 'DM us your resume NOW!'"", ""Vague application process: 'DM us' instead of formal portal""],
+  ""explanation"": ""This advertisement is highly suspicious because it offers an unusually high salary range of ₹4.5L to ₹6L for a basic data entry role requiring no experience. Legitimate companies typically use formal application portals rather than asking candidates to DM resumes on Instagram, which is a common tactic used in employment scams. The combination of high pay, low skill requirements, and urgent informal contact methods strongly suggests fraud."",
+  ""advice"": ""Do not send your resume or personal information via Instagram DM and verify the job posting directly on the official INEXAM EDUCATION website or recognized job portals. Report the ad to Instagram as a potential scam to protect other job seekers.""
+}"
+"Position: Python Developer
+Company: DataStream AI
+Location: Bangalore
+Salary: ₹10-14 LPA
+Requirement: Strong Python, Django, and SQL. 1-3 years experience.
+Recruiter email: talent.acquisition@datastream.ai","{
+  ""risk_score"": 15,
+  ""risk_level"": ""Low"",
+  ""red_flags"": [],
+  ""explanation"": This job posting appears legitimate as it lists specific technical requirements, a realistic salary range for the location, and uses a professional company email domain. There are no requests for money, unusual personal information, or vague job descriptions that typically signal a scam.
+  ""advice"": You should verify the company's existence on professional networking sites like LinkedIn before applying. If you proceed, send your resume directly to the provided email address and watch for standard interview procedures.
+}"
