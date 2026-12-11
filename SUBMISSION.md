@@ -71,9 +71,4 @@ Full model answers are in `test_results.csv`.
 ## Real-world usefulness
 A student can check a posting in seconds before sharing documents or paying money, and see exactly which phrases look suspicious. The same approach could be added to job boards or messaging apps as a first check.
 
-## Run instructions
-```
-pip install -r requirements.txt
-MODEL_PATH=<path to the downloaded adapter folder> streamlit run app.py
-```
 The adapter is loaded on top of the base model `Qwen/Qwen3.5-2B`, which downloads automatically the first time.
