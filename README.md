@@ -14,9 +14,34 @@ pip install -r requirements.txt
 export MODEL_PATH=<your trained model folder or Hugging Face repo>
 streamlit run app.py
 ```
-Try the examples in `samples.txt`.
 
-## Limits
+## Results
+
+Tested on 12 labelled postings (5 scams, 3 borderline, 4 genuine):
+
+| Method | Correct |
+|---|---|
+| Rules only | 6/12 |
+| Trained model only | 9/12 |
+| Final (model + rules) | 10/12 |
+
+All 5 scams were rated High and all 4 genuine postings were rated Low. The misses were borderline postings.
+
+AutoScientist reported a gain of 55.6%, with a win rate of 56% for the adapted model vs 44% for the base model.
+
+### Training
+![Win rate](results/win_rate.png)
+![Loss curves](results/loss_curves.png)
+
+### App demo
+![Scam posting, top](results/app_scam.png)
+![Scam posting, red flags](results/app_scam2.png)
+![Genuine posting, top](results/app_genuine.png)
+![Genuine posting, details](results/app_genuine2.png)
+
+## Limitations
+- The training data was skewed toward scams, so the model rarely says Medium and can over-flag or miss borderline postings.
+- The test set is only 12 postings, so the results are indicative, not statistically strong.
 - Trained on generated data, so it can miss new scam styles.
 - It gives a risk level, not proof. Always check the company on its official website.
 - Mostly English with some Hinglish.
